@@ -1,0 +1,5 @@
+require_relative "product"
+require_relative "delivery_rules"
+require_relative "offer"
+require_relative "basket"
+require_relative "setup"
